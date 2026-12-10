@@ -4,7 +4,7 @@
 
 Patients search for a medicine by brand name, generic name, symptom, or even a misspelling, see which nearby pharmacies stock it, and reserve it for pickup. Pharmacy owners manage inventory and get stock forecasts and low-stock alerts.
 
-`Kotlin (Android)` · `FastAPI (Python)` · `PostgreSQL / SQLite` · `PyTorch` · `sentence-transformers`
+`Kotlin (Android)` · `FastAPI (Python)` · `SQLite` · `PyTorch` · `sentence-transformers`
 
 > 🚧 **Status: partially working prototype.** Runs locally against a local backend; not deployed. Some features are still being finished and tested.
 
