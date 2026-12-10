@@ -1,6 +1,6 @@
 #  PharmaFind
 
-**AI-powered medicine availability and pharmacy finder for Kerala, India.**
+**AI-powered medicine availability and pharmacy finder.**
 
 Patients search for a medicine by brand name, generic name, symptom, or even a misspelling, see which nearby pharmacies stock it, and reserve it for pickup. Pharmacy owners manage inventory and get stock forecasts and low-stock alerts.
 
@@ -28,8 +28,6 @@ Patients search for a medicine by brand name, generic name, symptom, or even a m
 - Inventory dashboard with inline ±10 / ±50 stock controls and preset quantity buttons
 - **LSTM stock forecast** (7-day depletion prediction, bidirectional LSTM with attention)
 - Reservation management (view, collect, cancel)
-- Daily 9 AM low-stock notification
-
 ---
 
 ## 🗂️ Repository structure
